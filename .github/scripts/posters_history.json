@@ -101,6 +101,108 @@
         "date": "2026-12-16",
         "backdrop_path": "/1Rzdd9VjqXOE7rzMlaMdwHOTmkr.jpg"
     },
+    "tv_52814": {
+        "title": "Halo",
+        "genre": "action",
+        "date": "2026-12-16",
+        "backdrop_path": "/1qpUk27LVI9UoTS7S0EixUBj5aR.jpg"
+    },
+    "tv_259140": {
+        "title": "Ranma1/2",
+        "genre": "animation-japonaise",
+        "date": "2026-12-16",
+        "backdrop_path": "/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg"
+    },
+    "tv_65334": {
+        "title": "Miraculous: Tales of Ladybug & Cat Noir",
+        "genre": "animation",
+        "date": "2026-12-16",
+        "backdrop_path": "/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg"
+    },
+    "tv_100757": {
+        "title": "Outer Banks",
+        "genre": "aventure",
+        "date": "2026-12-16",
+        "backdrop_path": "/fjJ0aqDeDXFzmFXXJ4CF3ryB19b.jpg"
+    },
+    "tv_226285": {
+        "title": "Elsbeth",
+        "genre": "comedie",
+        "date": "2026-12-16",
+        "backdrop_path": "/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg"
+    },
+    "tv_119769": {
+        "title": "Taxi Driver",
+        "genre": "crime",
+        "date": "2026-12-16",
+        "backdrop_path": "/lkXfu1hXIRjXWkMKUNEtSC7uWWw.jpg"
+    },
+    "tv_71712": {
+        "title": "The Good Doctor",
+        "genre": "drame",
+        "date": "2026-12-16",
+        "backdrop_path": "/f3cin9kOz4nOrlYEMxGFQhv4bdN.jpg"
+    },
+    "movie_939243": {
+        "title": "Sonic the Hedgehog 3",
+        "genre": "famille",
+        "date": "2026-12-16",
+        "backdrop_path": "/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg"
+    },
+    "tv_213375": {
+        "title": "VisionQuest",
+        "genre": "fantastique",
+        "date": "2026-12-16",
+        "backdrop_path": "/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg"
+    },
+    "tv_279388": {
+        "title": "Pursuit of Jade",
+        "genre": "guerre",
+        "date": "2026-12-16",
+        "backdrop_path": "/yiUZ8Ck86FF3obLztVvSQqeBi0Y.jpg"
+    },
+    "tv_1905": {
+        "title": "The Situation Room with Wolf Blitzer",
+        "genre": "histoire",
+        "date": "2026-12-16",
+        "backdrop_path": "/wXwuFD00ygOaUemaCpdJb3AxrRY.jpg"
+    },
+    "movie_1379486": {
+        "title": "Victorian Psycho",
+        "genre": "horreur",
+        "date": "2026-12-16",
+        "backdrop_path": "/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg"
+    },
+    "tv_2942": {
+        "title": "The Tudors",
+        "genre": "romance",
+        "date": "2026-12-16",
+        "backdrop_path": "/cKsmzu5YpayNxc6Gs9KD8wyJV8M.jpg"
+    },
+    "movie_1081003": {
+        "title": "Supergirl",
+        "genre": "science-fiction",
+        "date": "2026-12-16",
+        "backdrop_path": "/6nlqYWDUpNem3v2bDCxQNSg41aY.jpg"
+    },
+    "tv_224": {
+        "title": "Match of the Day",
+        "genre": "sport",
+        "date": "2026-12-16",
+        "backdrop_path": "/qI2o5l4fJq2GY70DljFrshlNIwG.jpg"
+    },
+    "tv_277439": {
+        "title": "Cape Fear",
+        "genre": "thriller",
+        "date": "2026-12-16",
+        "backdrop_path": "/maOzDEEudq82nN9lRTumrGo9MvJ.jpg"
+    },
+    "tv_10980": {
+        "title": "Have Gun, Will Travel",
+        "genre": "western",
+        "date": "2026-12-16",
+        "backdrop_path": "/7z1QYCB1cu06u3oJwIupRlZ8SrX.jpg"
+    },
     "movie_1153576": {
         "title": "Street Fighter",
         "genre": "action",
