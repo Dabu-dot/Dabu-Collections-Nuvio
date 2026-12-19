@@ -1,4 +1,106 @@
 {
+    "movie_566525": {
+        "title": "Shang-Chi and the Legend of the Ten Rings",
+        "genre": "action",
+        "date": "2026-12-19",
+        "backdrop_path": "/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg"
+    },
+    "tv_96316": {
+        "title": "Rent-a-Girlfriend",
+        "genre": "animation-japonaise",
+        "date": "2026-12-19",
+        "backdrop_path": "/yNZTIhCmux27C8ZDOFlAB6LGOlg.jpg"
+    },
+    "movie_940009": {
+        "title": "Ray Gunn",
+        "genre": "animation",
+        "date": "2026-12-19",
+        "backdrop_path": "/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg"
+    },
+    "tv_129552": {
+        "title": "The Night Agent",
+        "genre": "aventure",
+        "date": "2026-12-19",
+        "backdrop_path": "/6VWu36UlyoMgnlZx3ECXXWLoTO0.jpg"
+    },
+    "tv_76949": {
+        "title": "La resistencia",
+        "genre": "comedie",
+        "date": "2026-12-19",
+        "backdrop_path": "/k3BPzReIXNF6CKjm1dRQwRZClLr.jpg"
+    },
+    "tv_19885": {
+        "title": "Sherlock",
+        "genre": "crime",
+        "date": "2026-12-19",
+        "backdrop_path": "/hmLTIRtVyTHShJl2Wb8LHmvUgJm.jpg"
+    },
+    "tv_254039": {
+        "title": "Critical Role Abridged",
+        "genre": "drame",
+        "date": "2026-12-19",
+        "backdrop_path": "/rRfQArZA7tUISWUWSlIelNWkzRV.jpg"
+    },
+    "tv_66203": {
+        "title": "Soy Luna",
+        "genre": "famille",
+        "date": "2026-12-19",
+        "backdrop_path": "/mXVr88l7877i0P4cLQl1mUvaXGJ.jpg"
+    },
+    "tv_119051": {
+        "title": "Wednesday",
+        "genre": "fantastique",
+        "date": "2026-12-19",
+        "backdrop_path": "/iHSwvRVsRyxpX7FE7GbviaDvgGZ.jpg"
+    },
+    "tv_137870": {
+        "title": "Love Like the Galaxy",
+        "genre": "guerre",
+        "date": "2026-12-19",
+        "backdrop_path": "/7koo7BXU9YfvYVEE5hpBKtq3I2.jpg"
+    },
+    "tv_44217": {
+        "title": "Vikings",
+        "genre": "histoire",
+        "date": "2026-12-19",
+        "backdrop_path": "/qsYgsPVYAzGYAPZuo2NkVctVFsd.jpg"
+    },
+    "movie_760104": {
+        "title": "X",
+        "genre": "horreur",
+        "date": "2026-12-19",
+        "backdrop_path": "/o375tDNib7tihlkWdtLW1fQhNL1.jpg"
+    },
+    "movie_1400336": {
+        "title": "Focker In-Law",
+        "genre": "romance",
+        "date": "2026-12-19",
+        "backdrop_path": "/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg"
+    },
+    "movie_263115": {
+        "title": "Logan",
+        "genre": "science-fiction",
+        "date": "2026-12-19",
+        "backdrop_path": "/qTdCfGyDisY9e8BLycszlyTsPWx.jpg"
+    },
+    "tv_82428": {
+        "title": "All American",
+        "genre": "sport",
+        "date": "2026-12-19",
+        "backdrop_path": "/w9c2tuwPGF1f219fFqhUMpqpOfw.jpg"
+    },
+    "tv_284647": {
+        "title": "Forensic Justice",
+        "genre": "thriller",
+        "date": "2026-12-19",
+        "backdrop_path": "/wgKUmRVx1CqjM7TEMInekVXPcgA.jpg"
+    },
+    "tv_61865": {
+        "title": "When Calls the Heart",
+        "genre": "western",
+        "date": "2026-12-19",
+        "backdrop_path": "/mTC6WbMEgZ6LLdwRqSDR5NVEslr.jpg"
+    },
     "movie_969681": {
         "title": "Spider-Man: Brand New Day",
         "genre": "action",
@@ -1324,107 +1426,5 @@
         "genre": "western",
         "date": "2026-12-06",
         "backdrop_path": "/qVu5MC7DiDOrlcKNZsb9rEJJ1UI.jpg"
-    },
-    "tv_111110": {
-        "title": "ONE PIECE",
-        "genre": "action",
-        "date": "2026-12-05",
-        "backdrop_path": "/qD211Hb5XwFxrszzBBe5EUYJerh.jpg"
-    },
-    "tv_96316": {
-        "title": "Rent-a-Girlfriend",
-        "genre": "animation-japonaise",
-        "date": "2026-12-05",
-        "backdrop_path": "/yNZTIhCmux27C8ZDOFlAB6LGOlg.jpg"
-    },
-    "tv_38693": {
-        "title": "Ninjago: Masters of Spinjitzu",
-        "genre": "animation",
-        "date": "2026-12-05",
-        "backdrop_path": "/ptEtIr3rVuAJpmbwaLJJqND6HVq.jpg"
-    },
-    "tv_129552": {
-        "title": "The Night Agent",
-        "genre": "aventure",
-        "date": "2026-12-05",
-        "backdrop_path": "/6VWu36UlyoMgnlZx3ECXXWLoTO0.jpg"
-    },
-    "tv_76949": {
-        "title": "La resistencia",
-        "genre": "comedie",
-        "date": "2026-12-05",
-        "backdrop_path": "/k3BPzReIXNF6CKjm1dRQwRZClLr.jpg"
-    },
-    "tv_96450": {
-        "title": "Miss Scarlet",
-        "genre": "crime",
-        "date": "2026-12-05",
-        "backdrop_path": "/fRkL08tLtjMKaiDjkdniAS2MXw6.jpg"
-    },
-    "tv_72750": {
-        "title": "Killing Eve",
-        "genre": "drame",
-        "date": "2026-12-05",
-        "backdrop_path": "/2eR0H27Us1tvbjd95oW7WhiKioC.jpg"
-    },
-    "tv_66203": {
-        "title": "Soy Luna",
-        "genre": "famille",
-        "date": "2026-12-05",
-        "backdrop_path": "/mXVr88l7877i0P4cLQl1mUvaXGJ.jpg"
-    },
-    "tv_110492": {
-        "title": "Peacemaker",
-        "genre": "fantastique",
-        "date": "2026-12-05",
-        "backdrop_path": "/ctxm191q5o3axFzQsvNPlbKoSYv.jpg"
-    },
-    "tv_63333": {
-        "title": "The Last Kingdom",
-        "genre": "guerre",
-        "date": "2026-12-05",
-        "backdrop_path": "/QbtctI8EzlhsyFDMUMyG3fli8B.jpg"
-    },
-    "tv_44217": {
-        "title": "Vikings",
-        "genre": "histoire",
-        "date": "2026-12-05",
-        "backdrop_path": "/qsYgsPVYAzGYAPZuo2NkVctVFsd.jpg"
-    },
-    "movie_760104": {
-        "title": "X",
-        "genre": "horreur",
-        "date": "2026-12-05",
-        "backdrop_path": "/o375tDNib7tihlkWdtLW1fQhNL1.jpg"
-    },
-    "movie_1400336": {
-        "title": "Focker In-Law",
-        "genre": "romance",
-        "date": "2026-12-05",
-        "backdrop_path": "/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg"
-    },
-    "tv_119051": {
-        "title": "Wednesday",
-        "genre": "science-fiction",
-        "date": "2026-12-05",
-        "backdrop_path": "/iHSwvRVsRyxpX7FE7GbviaDvgGZ.jpg"
-    },
-    "tv_82428": {
-        "title": "All American",
-        "genre": "sport",
-        "date": "2026-12-05",
-        "backdrop_path": "/w9c2tuwPGF1f219fFqhUMpqpOfw.jpg"
-    },
-    "tv_236235": {
-        "title": "The Gentlemen",
-        "genre": "thriller",
-        "date": "2026-12-05",
-        "backdrop_path": "/PqIW7PA74YBURz5slZkxc0K5Pl.jpg"
-    },
-    "tv_953": {
-        "title": "Maverick",
-        "genre": "western",
-        "date": "2026-12-05",
-        "backdrop_path": "/o0X11m9s7rmiJULBaV6A11hwxe2.jpg"
     }
 }
