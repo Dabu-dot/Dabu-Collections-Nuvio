@@ -1,4 +1,106 @@
 {
+    "movie_545611": {
+        "title": "Everything Everywhere All at Once",
+        "genre": "action",
+        "date": "2026-12-26",
+        "backdrop_path": "/tt79dbOPd9Z9ykEOpvckttgYXwH.jpg"
+    },
+    "tv_207468": {
+        "title": "Kaiju No. 8",
+        "genre": "animation-japonaise",
+        "date": "2026-12-26",
+        "backdrop_path": "/htGeuCcNhlBe8GTx3izKOsd8frw.jpg"
+    },
+    "tv_2190": {
+        "title": "South Park",
+        "genre": "animation",
+        "date": "2026-12-26",
+        "backdrop_path": "/41neXsH222hV2zrsTyw8h7javon.jpg"
+    },
+    "tv_224372": {
+        "title": "A Knight of the Seven Kingdoms",
+        "genre": "aventure",
+        "date": "2026-12-26",
+        "backdrop_path": "/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg"
+    },
+    "movie_1457866": {
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "genre": "comedie",
+        "date": "2026-12-26",
+        "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
+    },
+    "tv_69050": {
+        "title": "Riverdale",
+        "genre": "crime",
+        "date": "2026-12-26",
+        "backdrop_path": "/kb9XvtEnDhBVVit4eeKygqll4EA.jpg"
+    },
+    "tv_72879": {
+        "title": "Tomorrow Is Ours",
+        "genre": "drame",
+        "date": "2026-12-26",
+        "backdrop_path": "/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg"
+    },
+    "movie_1108427": {
+        "title": "Moana",
+        "genre": "famille",
+        "date": "2026-12-26",
+        "backdrop_path": "/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg"
+    },
+    "movie_1368337": {
+        "title": "The Odyssey",
+        "genre": "fantastique",
+        "date": "2026-12-26",
+        "backdrop_path": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg"
+    },
+    "tv_203857": {
+        "title": "The Diplomat",
+        "genre": "guerre",
+        "date": "2026-12-26",
+        "backdrop_path": "/zJRp5YP2K5NiEbaUPpccFpiCi5T.jpg"
+    },
+    "movie_1437696": {
+        "title": "Fatherland",
+        "genre": "histoire",
+        "date": "2026-12-26",
+        "backdrop_path": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
+    },
+    "movie_1400940": {
+        "title": "Clayface",
+        "genre": "horreur",
+        "date": "2026-12-26",
+        "backdrop_path": "/kVtOcoUJ68chBD2tmERkdWz7lK5.jpg"
+    },
+    "movie_1697911": {
+        "title": "Drummer Boy",
+        "genre": "romance",
+        "date": "2026-12-26",
+        "backdrop_path": "/p8iTqFPWHWeynwkUzAVXSMnXGsX.jpg"
+    },
+    "movie_1384216": {
+        "title": "The Dog Stars",
+        "genre": "science-fiction",
+        "date": "2026-12-26",
+        "backdrop_path": "/yhCHnkidQdR3lksbdyFxduRXFPK.jpg"
+    },
+    "movie_911430": {
+        "title": "F1",
+        "genre": "sport",
+        "date": "2026-12-26",
+        "backdrop_path": "/rZWkXnIyTLzUJpHSUpOb7vgB0BL.jpg"
+    },
+    "movie_1562642": {
+        "title": "Ghost Soldier",
+        "genre": "thriller",
+        "date": "2026-12-26",
+        "backdrop_path": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg"
+    },
+    "tv_73544": {
+        "title": "Warrior",
+        "genre": "western",
+        "date": "2026-12-26",
+        "backdrop_path": "/akshc6F3VmhJpvniRRlgqDt1ndT.jpg"
+    },
     "tv_88329": {
         "title": "Hawkeye",
         "genre": "action",
@@ -1324,107 +1426,5 @@
         "genre": "western",
         "date": "2026-12-13",
         "backdrop_path": "/uQUHCqxHsG9blvtCoL7vluMG9Jp.jpg"
-    },
-    "movie_1368337": {
-        "title": "The Odyssey",
-        "genre": "action",
-        "date": "2026-12-12",
-        "backdrop_path": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg"
-    },
-    "tv_67075": {
-        "title": "Mob Psycho 100",
-        "genre": "animation-japonaise",
-        "date": "2026-12-12",
-        "backdrop_path": "/kP5duNJEbTfXpBs6CITsaZ88pQi.jpg"
-    },
-    "tv_225180": {
-        "title": "BLUE EYE SAMURAI",
-        "genre": "animation",
-        "date": "2026-12-12",
-        "backdrop_path": "/oCMZpwLBcb3dnRuzEKWNWrw1tHz.jpg"
-    },
-    "tv_82856": {
-        "title": "The Mandalorian",
-        "genre": "aventure",
-        "date": "2026-12-12",
-        "backdrop_path": "/o7qi2v4uWQ8bZ1tW3KI0Ztn2epk.jpg"
-    },
-    "movie_1515392": {
-        "title": "Bad Day",
-        "genre": "comedie",
-        "date": "2026-12-12",
-        "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg"
-    },
-    "tv_69050": {
-        "title": "Riverdale",
-        "genre": "crime",
-        "date": "2026-12-12",
-        "backdrop_path": "/kb9XvtEnDhBVVit4eeKygqll4EA.jpg"
-    },
-    "tv_72879": {
-        "title": "Tomorrow Is Ours",
-        "genre": "drame",
-        "date": "2026-12-12",
-        "backdrop_path": "/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg"
-    },
-    "movie_447273": {
-        "title": "Snow White",
-        "genre": "famille",
-        "date": "2026-12-12",
-        "backdrop_path": "/tyfO9jHgkhypUFizRVYD0bytPjP.jpg"
-    },
-    "tv_76479": {
-        "title": "The Boys",
-        "genre": "fantastique",
-        "date": "2026-12-12",
-        "backdrop_path": "/n6vVs6z8obNbExdD3QHTr4Utu1Z.jpg"
-    },
-    "tv_203857": {
-        "title": "The Diplomat",
-        "genre": "guerre",
-        "date": "2026-12-12",
-        "backdrop_path": "/hzznrBI07C2chXivlLYvEmQESP7.jpg"
-    },
-    "tv_46518": {
-        "title": "Masters of the Air",
-        "genre": "histoire",
-        "date": "2026-12-12",
-        "backdrop_path": "/6snBXmgkscLEJQmxx46qEIlqYlB.jpg"
-    },
-    "movie_1400940": {
-        "title": "Clayface",
-        "genre": "horreur",
-        "date": "2026-12-12",
-        "backdrop_path": "/kVtOcoUJ68chBD2tmERkdWz7lK5.jpg"
-    },
-    "movie_1581": {
-        "title": "The Holiday",
-        "genre": "romance",
-        "date": "2026-12-12",
-        "backdrop_path": "/6JsSj8Km9Nj9m20YiAT8QqXK6cH.jpg"
-    },
-    "tv_127235": {
-        "title": "Invasion",
-        "genre": "science-fiction",
-        "date": "2026-12-12",
-        "backdrop_path": "/i9IEOD1Li1y89xRHKH9kiE8dt9z.jpg"
-    },
-    "movie_911430": {
-        "title": "F1",
-        "genre": "sport",
-        "date": "2026-12-12",
-        "backdrop_path": "/rZWkXnIyTLzUJpHSUpOb7vgB0BL.jpg"
-    },
-    "movie_1457866": {
-        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "genre": "thriller",
-        "date": "2026-12-12",
-        "backdrop_path": "/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg"
-    },
-    "tv_1018": {
-        "title": "Bonanza",
-        "genre": "western",
-        "date": "2026-12-12",
-        "backdrop_path": "/61OxoiBHvGFOB4gufYfypHyCbI4.jpg"
     }
 }
