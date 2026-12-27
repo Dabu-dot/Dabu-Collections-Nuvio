@@ -1,4 +1,106 @@
 {
+    "movie_524434": {
+        "title": "Eternals",
+        "genre": "action",
+        "date": "2026-12-27",
+        "backdrop_path": "/c6H7Z4u73ir3cIoCteuhJh7UCAR.jpg"
+    },
+    "tv_120089": {
+        "title": "SPY x FAMILY",
+        "genre": "animation-japonaise",
+        "date": "2026-12-27",
+        "backdrop_path": "/lysUnU6V0VfcthDbviuVlIqgHOR.jpg"
+    },
+    "tv_45140": {
+        "title": "Teen Titans Go!",
+        "genre": "animation",
+        "date": "2026-12-27",
+        "backdrop_path": "/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg"
+    },
+    "tv_108978": {
+        "title": "Reacher",
+        "genre": "aventure",
+        "date": "2026-12-27",
+        "backdrop_path": "/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg"
+    },
+    "tv_111803": {
+        "title": "The White Lotus",
+        "genre": "comedie",
+        "date": "2026-12-27",
+        "backdrop_path": "/sO0F9JRq7gTg1V7dZuinZ2jHGy9.jpg"
+    },
+    "movie_546554": {
+        "title": "Knives Out",
+        "genre": "crime",
+        "date": "2026-12-27",
+        "backdrop_path": "/AbRYlvwAKHs0YuyNO6NX9ofq4l6.jpg"
+    },
+    "tv_82596": {
+        "title": "Emily in Paris",
+        "genre": "drame",
+        "date": "2026-12-27",
+        "backdrop_path": "/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg"
+    },
+    "tv_103540": {
+        "title": "Percy Jackson and the Olympians",
+        "genre": "famille",
+        "date": "2026-12-27",
+        "backdrop_path": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg"
+    },
+    "tv_76479": {
+        "title": "The Boys",
+        "genre": "fantastique",
+        "date": "2026-12-27",
+        "backdrop_path": "/n6vVs6z8obNbExdD3QHTr4Utu1Z.jpg"
+    },
+    "tv_67026": {
+        "title": "Designated Survivor",
+        "genre": "guerre",
+        "date": "2026-12-27",
+        "backdrop_path": "/AhufsCP0kYIkpr0Iy2GrLSM1noL.jpg"
+    },
+    "tv_114461": {
+        "title": "Ahsoka",
+        "genre": "histoire",
+        "date": "2026-12-27",
+        "backdrop_path": "/mvoW41kdSxiobGZ9ONL1Tqrpt3h.jpg"
+    },
+    "movie_1400837": {
+        "title": "Other Mommy",
+        "genre": "horreur",
+        "date": "2026-12-27",
+        "backdrop_path": "/ncm7djsVTHQQMX2HEbEVxMUFchG.jpg"
+    },
+    "movie_1010581": {
+        "title": "My Fault",
+        "genre": "romance",
+        "date": "2026-12-27",
+        "backdrop_path": "/lntyt4OVDbcxA1l7LtwITbrD3FI.jpg"
+    },
+    "movie_299536": {
+        "title": "Avengers: Infinity War",
+        "genre": "science-fiction",
+        "date": "2026-12-27",
+        "backdrop_path": "/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg"
+    },
+    "tv_97546": {
+        "title": "Ted Lasso",
+        "genre": "sport",
+        "date": "2026-12-27",
+        "backdrop_path": "/8rDij8tYynUfu2hMVXynAp2pSjY.jpg"
+    },
+    "tv_76669": {
+        "title": "Elite",
+        "genre": "thriller",
+        "date": "2026-12-27",
+        "backdrop_path": "/eNPpCa7vxO6EYL1Z3H00JoeO4jL.jpg"
+    },
+    "tv_1018": {
+        "title": "Bonanza",
+        "genre": "western",
+        "date": "2026-12-27",
+        "backdrop_path": "/61OxoiBHvGFOB4gufYfypHyCbI4.jpg"
+    },
     "movie_545611": {
         "title": "Everything Everywhere All at Once",
         "genre": "action",
@@ -1324,107 +1426,5 @@
         "genre": "western",
         "date": "2026-12-14",
         "backdrop_path": "/rIycDdkLET20EVW2LPytLNuyOp3.jpg"
-    },
-    "movie_617126": {
-        "title": "The Fantastic 4: First Steps",
-        "genre": "action",
-        "date": "2026-12-13",
-        "backdrop_path": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg"
-    },
-    "tv_120089": {
-        "title": "SPY x FAMILY",
-        "genre": "animation-japonaise",
-        "date": "2026-12-13",
-        "backdrop_path": "/lysUnU6V0VfcthDbviuVlIqgHOR.jpg"
-    },
-    "tv_68073": {
-        "title": "The Loud House",
-        "genre": "animation",
-        "date": "2026-12-13",
-        "backdrop_path": "/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg"
-    },
-    "tv_108978": {
-        "title": "Reacher",
-        "genre": "aventure",
-        "date": "2026-12-13",
-        "backdrop_path": "/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg"
-    },
-    "movie_1248832": {
-        "title": "Digger",
-        "genre": "comedie",
-        "date": "2026-12-13",
-        "backdrop_path": "/b7t3r39Oll5qPxBKzLZ8eHMBD7l.jpg"
-    },
-    "tv_70523": {
-        "title": "Dark",
-        "genre": "crime",
-        "date": "2026-12-13",
-        "backdrop_path": "/2VpSajCTI26zddsp5cSjqfCBKEa.jpg"
-    },
-    "tv_71790": {
-        "title": "S.W.A.T.",
-        "genre": "drame",
-        "date": "2026-12-13",
-        "backdrop_path": "/jD7rNZDOrTP0ESP7S7Lmq6zYSAP.jpg"
-    },
-    "tv_103540": {
-        "title": "Percy Jackson and the Olympians",
-        "genre": "famille",
-        "date": "2026-12-13",
-        "backdrop_path": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg"
-    },
-    "movie_1741617": {
-        "title": "Hansel & Gretel's Halloween",
-        "genre": "fantastique",
-        "date": "2026-12-13",
-        "backdrop_path": "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg"
-    },
-    "tv_67026": {
-        "title": "Designated Survivor",
-        "genre": "guerre",
-        "date": "2026-12-13",
-        "backdrop_path": "/AhufsCP0kYIkpr0Iy2GrLSM1noL.jpg"
-    },
-    "movie_1532610": {
-        "title": "INK",
-        "genre": "histoire",
-        "date": "2026-12-13",
-        "backdrop_path": "/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg"
-    },
-    "movie_1400837": {
-        "title": "Other Mommy",
-        "genre": "horreur",
-        "date": "2026-12-13",
-        "backdrop_path": "/ncm7djsVTHQQMX2HEbEVxMUFchG.jpg"
-    },
-    "movie_1010581": {
-        "title": "My Fault",
-        "genre": "romance",
-        "date": "2026-12-13",
-        "backdrop_path": "/lntyt4OVDbcxA1l7LtwITbrD3FI.jpg"
-    },
-    "movie_299536": {
-        "title": "Avengers: Infinity War",
-        "genre": "science-fiction",
-        "date": "2026-12-13",
-        "backdrop_path": "/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg"
-    },
-    "tv_97546": {
-        "title": "Ted Lasso",
-        "genre": "sport",
-        "date": "2026-12-13",
-        "backdrop_path": "/8rDij8tYynUfu2hMVXynAp2pSjY.jpg"
-    },
-    "tv_76669": {
-        "title": "Elite",
-        "genre": "thriller",
-        "date": "2026-12-13",
-        "backdrop_path": "/eNPpCa7vxO6EYL1Z3H00JoeO4jL.jpg"
-    },
-    "tv_118357": {
-        "title": "1883",
-        "genre": "western",
-        "date": "2026-12-13",
-        "backdrop_path": "/uQUHCqxHsG9blvtCoL7vluMG9Jp.jpg"
     }
 }
